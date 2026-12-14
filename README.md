@@ -2,6 +2,10 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Robert%20Portilho&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Backend%20Developer%20%C2%B7%20Java%20%26%20Go%20%C2%B7%20Observability&descAlignY=58&descSize=17" width="100%" alt="Robert Portilho" />
 
+<img src="assets/avatar.png" width="180" alt="Robert Portilho — illustration" style="border-radius:50%" />
+
+<br/><br/>
+
 <a href="https://www.linkedin.com/in/robert-portilho-422782a0">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
@@ -73,6 +77,19 @@ I also study software architecture, with hands-on practice in **Domain-Driven De
 <div align="center">
 
 <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/robert-portilho/robert-portilho/output/github-contribution-grid-snake.svg" />
+
+</div>
+
+---
+
+<div align="center">
+
+> *To see a World in a Grain of Sand*
+> *And a Heaven in a Wild Flower*
+> *Hold Infinity in the palm of your hand*
+> *And Eternity in an hour*
+>
+> — **William Blake**, *Auguries of Innocence*
 
 </div>
 
