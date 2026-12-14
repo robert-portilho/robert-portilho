@@ -64,10 +64,6 @@ I also study software architecture, with hands-on practice in **Domain-Driven De
 
 <img src="https://streak-stats.demolab.com?user=robert-portilho&theme=tokyonight&hide_border=true&border_radius=12" alt="Contribution streak" />
 
-<br/><br/>
-
-<img width="100%" src="https://ghchart.rshah.org/2c5364/robert-portilho" alt="Contribution activity graph" />
-
 </div>
 
 ---
