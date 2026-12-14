@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Robert%20Portilho&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Backend%20Developer%20%C2%B7%20Java%20%26%20Go%20%C2%B7%20Observability&descAlignY=58&descSize=17" width="100%" alt="Robert Portilho" />
+<img src="assets/banner.svg" width="100%" alt="Robert Portilho" />
 
-<img src="assets/avatar.png" width="180" alt="Robert Portilho — illustration" style="border-radius:50%" />
+<img src="assets/avatar-flat.png" width="180" alt="Robert Portilho — illustration" style="border-radius:50%" />
 
 <br/><br/>
 
@@ -93,4 +93,4 @@ I also study software architecture, with hands-on practice in **Domain-Driven De
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="" />
+<img src="assets/footer.svg" width="100%" alt="" />
