@@ -1,50 +1,79 @@
-<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=robert-portilho.robert-portilho" />
-
-<h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Robert+Portilho!;" />
-</h1>
-
-<h3 align="center">A passionate software developer from Brazil 🇧🇷</h3>
-<br/>
-
-
-<div align="center"> 
-  <a href="https://www.linkedin.com/in/robert-portilho-422782a0" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank" />
-  </a>
- <!-- <a href="https://robert-portilho.github.io" target="_blank">
-     <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white" target="_blank" /> 
-    -->
-  </a>
-</div>
-
- <hr/>
-
- <h2 align="center">⚒️ Languages-Frameworks-Tools ⚒️</h2>
-<br/>
 <div align="center">
-    <img src="https://skillicons.dev/icons?i=angular,flutter,bootstrap,html,css,vscode,github,git" />
-    <br>
-    <img src="https://skillicons.dev/icons?i=nodejs,python,cs,javascript,typescript,java,dart" /><br>
+
+# Olá, eu sou o Robert Portilho 👋
+
+### Desenvolvedor de software do Brasil 🇧🇷
+
+Backend com **Java** e **Go**, com interesse especial em **observabilidade** —
+OpenTelemetry, eBPF, pipelines de telemetria e o que mais ajudar a enxergar
+o que um sistema está fazendo de verdade.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/robert-portilho-422782a0)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/robert.portilho)
+
 </div>
 
-<br/>
-<hr/>
+---
+
+## 🔭 No que eu tenho trabalhado
+
+- **Observabilidade na prática** — geradores de manifesto para OpenTelemetry,
+  experimentos com eBPF e pipelines de telemetria em Java e Go
+- **Arquitetura de software** — DDD aplicado no Tech Challenge da FIAP
+- **Estudos contínuos** — algoritmos, estruturas de dados e projetos pequenos
+  para testar ideias novas
+
+## 🛠️ Stack
 
 <div align="center">
-  <h2>🐍 My Contributions 🐍</h2>
-  <br>
-  <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/robert-portilho/robert-portilho/output/github-contribution-grid-snake.svg" />
-  
-  <br/><br/><br/>
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+
+![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000000?style=for-the-badge&logo=opentelemetry&logoColor=white)
+![eBPF](https://img.shields.io/badge/eBPF-FFB900?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
 </div>
 
-<hr/>
+## 📌 Projetos em destaque
 
-<h2 align="center">⚡ Stats ⚡</h2>
-<br>
-<div align=center>
-  <img width=390 src="https://github-readme-stats.vercel.app/api?username=robert-portilho&count_private=true&show_icons=true&theme=react&rank_icon=github&border_radius=10" alt="readme stats" />
-  <br/>
-  <img width=390 align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=robert-portilho&hide=HTML&langs_count=8&layout=compact&theme=react&border_radius=10&size_weight=0.5&count_weight=0.5&exclude_repo=github-readme-stats&v=20242211" alt="top langs" />
+| Projeto | O que é | Stack |
+|---|---|---|
+| [oficina-ddd](https://github.com/robert-portilho/oficina-ddd) | Sistema de oficina mecânica com Domain-Driven Design — Tech Challenge FIAP | Java |
+| [otel-manifest-generator](https://github.com/robert-portilho/otel-manifest-generator) | Gerador de manifestos para instrumentação com OpenTelemetry | Go |
+| [custom-ebpf](https://github.com/robert-portilho/custom-ebpf) | Experimentos de observabilidade de baixo nível com eBPF | Go |
+| [pipeline_telemetria](https://github.com/robert-portilho/pipeline_telemetria) | Pipeline de coleta e processamento de telemetria | Java |
+| [drain3-demo](https://github.com/robert-portilho/drain3-demo) | Demonstração do algoritmo Drain3 para parsing de logs | Go |
+| [cookbook-ninja-creami](https://robert-portilho.github.io/cookbook-ninja-creami/) | 🍦 Projeto pessoal: livro de receitas interativo para a Ninja Creami | HTML |
+
+## 📊 GitHub em números
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=robert-portilho&count_private=true&show_icons=true&theme=tokyonight&border_radius=10" alt="Estatísticas do GitHub" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=robert-portilho&hide=HTML&langs_count=8&layout=compact&theme=tokyonight&border_radius=10" alt="Linguagens mais usadas" />
+
+</div>
+
+## 🐍 Contribuições
+
+<div align="center">
+
+<img alt="Cobrinha comendo minhas contribuições" src="https://raw.githubusercontent.com/robert-portilho/robert-portilho/output/github-contribution-grid-snake.svg" />
+
+</div>
+
+---
+
+<div align="center">
+
+*Paisagens, caminhos e pausas — no código e fora dele.* 🏔️
+
 </div>
