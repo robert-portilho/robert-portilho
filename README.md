@@ -66,7 +66,7 @@ I also study software architecture, with hands-on practice in **Domain-Driven De
 
 <br/><br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=robert-portilho&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" />
+<img width="100%" src="assets/activity.svg" alt="Contribution activity graph" />
 
 </div>
 
